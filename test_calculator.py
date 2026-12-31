@@ -52,7 +52,7 @@ def test_divide(calc, a, b, expected):
 # -------------------------------
 
 def test_divide_by_zero(calc):
-    with pytest.raises(AssertionError):
+    with pytest.raises(ZeroDivisionError):
         calc.divide(5, 0)
 
 
